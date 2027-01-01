@@ -1,21 +1,17 @@
 # From submitted files to a long-term archive package
 
-A pipeline that takes a package of documents (SIP), checks it, turns the PDFs
-into TIFF images, and builds an archive package (AIP). It follows the OAIS model
-for digital archives. Temporal runs it as a workflow.
+A pipeline that takes a package of documents (SIP), checks it, turns the PDFs into TIFF images, and builds an archive package (AIP). It follows the OAIS model for digital archives. Temporal runs it as a workflow.
 
-```
- SIP folder or .7z
-   -> check every file against the checksums in METS.xml
-   -> find the file format (Siegfried) and confirm it (DROID)
-   -> PDF to TIFF with Ghostscript, TIFF is copied
-   -> build the AIP folder and pack it as .7z
-   -> record it in Postgres and Elasticsearch
-```
+![A submitted package is checked, converted and packed, then recorded in Postgres and Elasticsearch](figures/overview.png)
 
-## Run
+## 1. Install
 
 Needed: Docker with Compose, and Python 3.9 or newer.
+
+```bash
+git clone https://github.com/thanminh24/Ingest_OAIS_conform.git
+cd Ingest_OAIS_conform
+```
 
 DROID is too large to keep here. Download it once:
 
@@ -33,17 +29,7 @@ docker compose -f docker/setup/docker-compose.yml --profile tools up -d
 docker exec -i sip_poc_postgres psql -U sip -d sip < scripts/fpr_seed.sql
 ```
 
-Start the worker, then send it the sample from a second terminal:
-
-```bash
-python -m temporal.worker
-python -m temporal.run_aip --ingest-dir samples/sip_out_A06.32-001-06-0002
-```
-
-The Temporal page is at http://localhost:8233. The result is a folder in `runs/`
-and a `.7z` file in `OAIS_ARCHIVE/`.
-
-## Settings
+## 2. Settings
 
 Logins are local defaults. Change them before any other use.
 
@@ -54,19 +40,34 @@ Logins are local defaults. Change them before any other use.
 | Elasticsearch address | `--es-url` |
 | Output folder | `--oais-root` |
 
-## Result
+## 3. Run
+
+Start the worker, then send it the sample from a second terminal:
+
+```bash
+python -m temporal.worker
+python -m temporal.run_aip --ingest-dir samples/sip_out_A06.32-001-06-0002
+```
+
+The Temporal page is at http://localhost:8233. The result is a folder in `runs/`
+and a `.7z` file in `OAIS_ARCHIVE/`.
+
+## 4. Result
 
 On 22 December 2025 the sample package with 9 PDFs went through all steps and
 gave 9 TIFF files, one `.7z` archive and one row in Postgres.
 
-## What is where
+## 5. Code layout
 
-| Folder | Content |
-| --- | --- |
-| `temporal/` | Workflow, worker and start command |
-| `aip_pipeline.py`, `scripts/` | The steps themselves |
-| `docker/` | Images for the tools, and the Compose file |
-| `samples/` | One public sample package, with the rules it follows (Circular 05/2025/TT-BNV of the Vietnamese Ministry of Home Affairs) |
+```text
+temporal/         workflow, worker and start command
+aip_pipeline.py   the steps in order
+scripts/          the steps themselves
+docker/           images for the tools, and the Compose file
+samples/          one public sample package
+```
+
+The sample follows Circular 05/2025/TT-BNV of the Vietnamese Ministry of Home Affairs.
 
 ## Known limits
 
@@ -75,3 +76,7 @@ gave 9 TIFF files, one `.7z` archive and one row in Postgres.
 - Only PDF and TIFF are handled.
 - The later quality check of the finished package is not built yet.
 - The METS file of the archive package is minimal.
+
+## License
+
+[MIT](LICENSE)

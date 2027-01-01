@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<simpledc xmlns="urn:bnv:ead:doc" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:bnv:ead:doc ../../../../schemas/EAD_doc.xsd">
+  <docId>A06.32-001-06-0002-006</docId>
+  <docCode>A06.32-001-06-0002</docCode>
+  <maintenance>01</maintenance>
+  <typeName>07</typeName>
+  <codeNumber>1692</codeNumber>
+  <codeNotation>—TB/TU</codeNotation>
+  <issuedDate>28/05/2015</issuedDate>
+  <organName/>
+  <subject>KẾT LUẬN CỦA THƯỜNG TRỰC TỈNH ỦY</subject>
+  <language>01</language>
+  <numberOfPage>3</numberOfPage>
+  <inforSign/>
+  <keyword/>
+  <mode/>
+  <confidenceLevel>01</confidenceLevel>
+  <autograph>Nguyễn Hồng Lĩnh</autograph>
+  <format>Tài liệu bảo quản nguyên vẹn. Hình ảnh, chữ rõ nét dễ đọc. Tình trạng vật lý của tài liệu tốt</format>
+  <process>0</process>
+  <description>Đảng Cộng Sản Việt Nam</description>
+</simpledc>

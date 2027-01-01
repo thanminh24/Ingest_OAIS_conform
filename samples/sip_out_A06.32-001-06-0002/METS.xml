@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mets xmlns="http://www.loc.gov/METS/" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:csip="https://DILCIS.eu/XML/METS/CSIPExtensionMETS" OBJID="uuid-73642e29-a7ec-4c54-9a55-367a4b5a37e3" TYPE="Mixed" PROFILE="https://earkcsip.dilcis.eu/profile/E-ARK-CSIP.xml" xsi:schemaLocation="http://www.loc.gov/METS/ schemas/mets1-12.xsd">
+  <metsHdr CREATEDATE="2025-10-06T11:58:08+07:00" csip:OAISPACKAGETYPE="SIP">
+    <agent ROLE="CREATOR" TYPE="OTHER" OTHERTYPE="SOFTWARE">
+      <name>VN Archival Packager</name>
+      <note csip:NOTETYPE="SOFTWARE VERSION">1.0.0</note>
+    </agent>
+  </metsHdr>
+  <dmdSec ID="uuid-490f1457-5a83-47e7-b438-bdb18dce0506" CREATED="2025-10-06T11:58:08+07:00" STATUS="CURRENT">
+    <mdRef ID="uuid-ee5cf7c4-1f86-4eb6-aef0-5c60252cec29" LOCTYPE="URL" MDTYPE="OTHER" OTHERMDTYPE="EAD" MDTYPEVERSION="1.0" xlink:href="metadata/descriptive/EAD.xml" MIMETYPE="text/xml" SIZE="878" CREATED="2025-10-06T11:58:08+07:00" CHECKSUMTYPE="SHA-256" CHECKSUM="6086A92301AE439F9EC1423E19D5E3867656EE9BDFCC951B7094BE1B5433DB8D"/>
+  </dmdSec>
+  <fileSec ID="uuid-67973189-77c4-44df-b997-34bf9da7d9b1">
+    <fileGrp ID="uuid-e2fcd7f4-bdf2-442c-978c-cbb091268635" USE="Schemas">
+      <file ID="ID-uuid-fbe3169f-e058-460f-aeae-a02e6e704854" MIMETYPE="application/octet-stream" SIZE="1712" CREATED="2025-10-06T11:58:08+07:00" CHECKSUMTYPE="SHA-256" CHECKSUM="CFC96F4E571C123378DC61245A8FCD47A8F1B2BC64A0B9B50EB2C7E0F1A98E2D">
+        <FLocat xlink:type="simple" xlink:href="schemas/EAD.xsd" LOCTYPE="URL"/>
+      </file>
+      <file ID="ID-uuid-2cc452a0-5a92-428f-9346-dcc07103a8d3" MIMETYPE="application/octet-stream" SIZE="1844" CREATED="2025-10-06T11:58:08+07:00" CHECKSUMTYPE="SHA-256" CHECKSUM="72C04B72FE4E04B98465B74C693ABFA142F104B52191CF60A519DA885E3AFA25">
+        <FLocat xlink:type="simple" xlink:href="schemas/EAD_doc.xsd" LOCTYPE="URL"/>
+      </file>
+      <file ID="ID-uuid-7ec68e0b-2f43-42ef-ac62-bf812fc8870f" MIMETYPE="application/octet-stream" SIZE="1606" CREATED="2025-10-06T11:58:08+07:00" CHECKSUMTYPE="SHA-256" CHECKSUM="08AC4D3C47AF33114B8EF763CC517A7100913DD13E6AB03BBF27EF92E1EBE4BA">
+        <FLocat xlink:type="simple" xlink:href="schemas/EAD_media.xsd" LOCTYPE="URL"/>
+      </file>
+      <file ID="ID-uuid-ad5d1a1f-840e-4122-8a89-f74869e9c238" MIMETYPE="application/octet-stream" SIZE="1681" CREATED="2025-10-06T11:58:08+07:00" CHECKSUMTYPE="SHA-256" CHECKSUM="93FF08CB376FCBC5F9B87838B1D1B5D8E7E05A4DBB9235F80B2A3FF06FE0A47E">
+        <FLocat xlink:type="simple" xlink:href="schemas/EAD_pic.xsd" LOCTYPE="URL"/>
+      </file>
+      <file ID="ID-uuid-aae358e7-2fbb-499e-a713-823e8ff81e3d" MIMETYPE="application/octet-stream" SIZE="36311" CREATED="2025-10-06T11:58:08+07:00" CHECKSUMTYPE="SHA-256" CHECKSUM="BCD8E8EC237217C2BB3B15AFCF07ABAF53519CF57B193B9D898A1B881533C566">
+        <FLocat xlink:type="simple" xlink:href="schemas/mets1-12.xsd" LOCTYPE="URL"/>
+      </file>
+      <file ID="ID-uuid-95b8dec8-660c-4cf9-8e2e-859663563b4b" MIMETYPE="application/octet-stream" SIZE="9123" CREATED="2025-10-06T11:58:08+07:00" CHECKSUMTYPE="SHA-256" CHECKSUM="0BCA167A1B2FAABF9F2BB59A7C55C09B25C71974DB4D6125F91A14B7071F5E9C">
+        <FLocat xlink:type="simple" xlink:href="schemas/xml.xsd" LOCTYPE="URL"/>
+      </file>
+    </fileGrp>
+    <fileGrp ID="uuid-23778f9d-07af-4a78-a3aa-cde76d7ae54e" USE="Documentation">
+      <file ID="ID-uuid-b9c11fad-f519-4c6f-87a8-27763301cd6a" MIMETYPE="application/pdf" SIZE="9844224" CREATED="2025-10-06T11:58:08+07:00" CHECKSUMTYPE="SHA-256" CHECKSUM="5DC6291AD2919A2F087F9BCE545AFDAC978093EB2663004A58728721C84CFAE0">
+        <FLocat xlink:type="simple" xlink:href="documentation/05-bnv (1).pdf" LOCTYPE="URL"/>
+      </file>
+      <file ID="ID-uuid-0b3f17af-e75b-4f70-bbe0-8e1dd333a3c8" MIMETYPE="application/pdf" SIZE="1300316" CREATED="2025-10-06T11:58:08+07:00" CHECKSUMTYPE="SHA-256" CHECKSUM="3F4C7BC2D75449A09A7B3ACFE236706FBA7977A6499795625B1A0C27F575FF27">
+        <FLocat xlink:type="simple" xlink:href="documentation/Sip_hoso.pdf" LOCTYPE="URL"/>
+      </file>
+      <file ID="ID-uuid-4c43101e-ba6e-41d2-bc55-103ebabe7332" MIMETYPE="application/pdf" SIZE="1304228" CREATED="2025-10-06T11:58:08+07:00" CHECKSUMTYPE="SHA-256" CHECKSUM="6EA83969C1EE0E9894926EFDC143185169CE3FB7AB7A14FD9F2044960AE16C42">
+        <FLocat xlink:type="simple" xlink:href="documentation/Sip_tailieu.pdf" LOCTYPE="URL"/>
+      </file>
+      <file ID="ID-uuid-a2898726-36cb-41ca-ab7c-5d45df63b14a" MIMETYPE="application/pdf" SIZE="1300316" CREATED="2025-10-06T11:58:08+07:00" CHECKSUMTYPE="SHA-256" CHECKSUM="3F4C7BC2D75449A09A7B3ACFE236706FBA7977A6499795625B1A0C27F575FF27">
+        <FLocat xlink:type="simple" xlink:href="documentation/UserManual.pdf" LOCTYPE="URL"/>
+      </file>
+    </fileGrp>
+    <fileGrp ID="uuid-98cf7964-1f5f-4d20-8043-0f2fb0b93cca" USE="Representations/rep1">
+      <file ID="uuid-REP1-METS" MIMETYPE="text/xml" SIZE="20560" CREATED="2025-10-06T11:58:08+07:00" CHECKSUMTYPE="SHA-256" CHECKSUM="1781DF3FF1D26572B50CC6D99EBD36B843A1DDF933E9BD55E0431FAAE633E348">
+        <FLocat xlink:type="simple" xlink:href="representations/rep1/METS.xml" LOCTYPE="URL"/>
+      </file>
+    </fileGrp>
+  </fileSec>
+  <structMap ID="uuid-da30c6ff-65ae-4f69-b5cf-fd63396bda7d" LABEL="CSIP" TYPE="PHYSICAL">
+    <div ID="uuid-6211112c-d8f2-487b-8a29-93af475c7f0a" LABEL="uuid-6211112c-d8f2-487b-8a29-93af475c7f0a">
+      <div ID="uuid-24169844-eb0e-4aab-98c2-0ba387b4a897" DMDID="uuid-490f1457-5a83-47e7-b438-bdb18dce0506" LABEL="Metadata"/>
+      <div ID="uuid-38d05953-2fc4-48ba-851c-4b77aaebb5ea" LABEL="Schemas">
+        <fptr FILEID="ID-uuid-fbe3169f-e058-460f-aeae-a02e6e704854"/>
+        <fptr FILEID="ID-uuid-2cc452a0-5a92-428f-9346-dcc07103a8d3"/>
+        <fptr FILEID="ID-uuid-7ec68e0b-2f43-42ef-ac62-bf812fc8870f"/>
+        <fptr FILEID="ID-uuid-ad5d1a1f-840e-4122-8a89-f74869e9c238"/>
+        <fptr FILEID="ID-uuid-aae358e7-2fbb-499e-a713-823e8ff81e3d"/>
+        <fptr FILEID="ID-uuid-95b8dec8-660c-4cf9-8e2e-859663563b4b"/>
+      </div>
+      <div ID="uuid-7e11bf9a-c16f-41b4-93ed-2116e6ed63ad" LABEL="Documentation">
+        <fptr FILEID="ID-uuid-b9c11fad-f519-4c6f-87a8-27763301cd6a"/>
+        <fptr FILEID="ID-uuid-0b3f17af-e75b-4f70-bbe0-8e1dd333a3c8"/>
+        <fptr FILEID="ID-uuid-4c43101e-ba6e-41d2-bc55-103ebabe7332"/>
+        <fptr FILEID="ID-uuid-a2898726-36cb-41ca-ab7c-5d45df63b14a"/>
+      </div>
+      <div ID="uuid-dbce9d74-a356-4109-a318-4822922cf3da" LABEL="Representations/rep1">
+        <mptr xlink:type="simple" xlink:href="representations/rep1/METS.xml" xlink:title="uuid-98cf7964-1f5f-4d20-8043-0f2fb0b93cca" LOCTYPE="URL"/>
+      </div>
+    </div>
+  </structMap>
+</mets>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<simpledc xmlns="urn:bnv:ead:doc" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:bnv:ead:doc ../../../../schemas/EAD_doc.xsd">
+  <docId>A06.32-001-06-0002-005</docId>
+  <docCode>A06.32-001-06-0002</docCode>
+  <maintenance>01</maintenance>
+  <typeName>22</typeName>
+  <codeNumber>0015</codeNumber>
+  <codeNotation>PC/TU</codeNotation>
+  <issuedDate>15/09/2014</issuedDate>
+  <organName/>
+  <subject>V/v Quy định về chế độ chỉ tổ chức đại hội đảng các cấp cơ sở, cấp trên cơ sở tiến tới Đại hội đại biểu toàn quốc Lần thứ XII của Đảng</subject>
+  <language>01</language>
+  <numberOfPage>9</numberOfPage>
+  <inforSign/>
+  <keyword/>
+  <mode/>
+  <confidenceLevel>01</confidenceLevel>
+  <autograph>Nguyễn Thị Thu Hương</autograph>
+  <format>Tài liệu bảo quản nguyên vẹn. Hình ảnh, chữ rõ nét dễ đọc. Tình trạng vật lý của tài liệu tốt</format>
+  <process>0</process>
+  <description>Đảng Cộng Sản Việt Nam</description>
+</simpledc>

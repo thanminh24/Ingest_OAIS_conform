@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.log
+*.env
+docker/droid/dist/
+runs/
+OAIS_ARCHIVE/
+*.zip

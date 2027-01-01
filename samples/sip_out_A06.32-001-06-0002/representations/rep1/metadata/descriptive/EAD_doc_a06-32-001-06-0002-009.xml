@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<simpledc xmlns="urn:bnv:ead:doc" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:bnv:ead:doc ../../../../schemas/EAD_doc.xsd">
+  <docId>A06.32-001-06-0002-009</docId>
+  <docCode>A06.32-001-06-0002</docCode>
+  <maintenance>01</maintenance>
+  <typeName>08</typeName>
+  <codeNumber>0017</codeNumber>
+  <codeNotation>-HD/BTC</codeNotation>
+  <issuedDate>12/09/2014</issuedDate>
+  <organName/>
+  <subject>Công tác nhân sự cấp ủy tại Đại hội đảng bộ các cấp nhiệm kỳ 2015-2020</subject>
+  <language>01</language>
+  <numberOfPage>14</numberOfPage>
+  <inforSign/>
+  <keyword/>
+  <mode/>
+  <confidenceLevel>01</confidenceLevel>
+  <autograph>Tạ Văn Kiệt</autograph>
+  <format>Tài liệu bảo quản nguyên vẹn. Hình ảnh, chữ rõ nét dễ đọc. Tình trạng vật lý của tài liệu tốt</format>
+  <process>0</process>
+  <description>Đảng Cộng Sản Việt Nam</description>
+</simpledc>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<simpledc xmlns="urn:bnv:ead:doc" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:bnv:ead:doc ../../../../schemas/EAD_doc.xsd">
+  <docId>A06.32-001-06-0002-002</docId>
+  <docCode>A06.32-001-06-0002</docCode>
+  <maintenance>01</maintenance>
+  <typeName>10</typeName>
+  <codeNumber>0114</codeNumber>
+  <codeNotation>—KH/TU</codeNotation>
+  <issuedDate>11/9/2014</issuedDate>
+  <organName/>
+  <subject>Triển khai thực hiện đại hội đảng bộ các cấp</subject>
+  <language>01</language>
+  <numberOfPage>3</numberOfPage>
+  <inforSign/>
+  <keyword/>
+  <mode/>
+  <confidenceLevel>01</confidenceLevel>
+  <autograph>Nguyễn Tuấn Minh</autograph>
+  <format>Tài liệu bảo quản nguyên vẹn. Hình ảnh, chữ rõ nét dễ đọc. Tình trạng vật lý của tài liệu tốt</format>
+  <process>0</process>
+  <description>Đảng Cộng Sản Việt Nam</description>
+</simpledc>

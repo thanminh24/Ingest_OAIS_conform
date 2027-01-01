@@ -52,6 +52,13 @@ python -m temporal.run_aip --ingest-dir samples/sip_out_A06.32-001-06-0002
 The Temporal page is at http://localhost:8233. The result is a folder in `runs/`
 and a `.7z` file in `OAIS_ARCHIVE/`.
 
+Check the file list of the archive, without Docker:
+
+```bash
+pip install pytest
+python -m pytest
+```
+
 ## 4. Result
 
 On 22 December 2025 the sample package with 9 PDFs went through all steps and
@@ -65,6 +72,7 @@ aip_pipeline.py   the steps in order
 scripts/          reading the package, format rules, packing, saving
 docker/           images for the tools, and the Compose file
 samples/          one public sample package
+tests/            checks of the archive's file list
 ```
 
 The sample follows Circular 05/2025/TT-BNV of the Vietnamese Ministry of Home Affairs.

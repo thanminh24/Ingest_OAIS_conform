@@ -18,7 +18,7 @@ from .aip_workflows import AipWorkflow, AipWorkflowInput
 
 def parse_cli() -> argparse.Namespace:
     p = argparse.ArgumentParser(description="Start AIP workflow")
-    p.add_argument("--ingest-dir", required=True, help="Directory containing SIPs (dirs or zip/7z)")
+    p.add_argument("--ingest-dir", required=True, help="Directory containing SIPs (folders or .zip files)")
     p.add_argument("--fpr-dsn", default="dbname=sip user=sip password=sip host=localhost port=5432")
     p.add_argument("--es-url", default="http://localhost:9200")
     p.add_argument("--es-index", default="sipfiles")
@@ -44,7 +44,7 @@ async def main_async() -> None:
         for p in ingest_dir.iterdir():
             if p.is_dir() and p.name.startswith("sip_out_"):
                 sip_paths.append(str(p.resolve()))
-            elif p.is_file() and (p.suffix.lower() in {".zip", ".7z"}) and p.name.startswith("sip_out_"):
+            elif p.is_file() and p.suffix.lower() == ".zip" and p.name.startswith("sip_out_"):
                 sip_paths.append(str(p.resolve()))
 
     if not sip_paths:

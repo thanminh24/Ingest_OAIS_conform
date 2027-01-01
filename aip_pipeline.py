@@ -181,12 +181,16 @@ def write_simple_mets(aip_dir: Path, case_id: str) -> None:
         return mt or "application/octet-stream"
 
     def add_files(filegrp, paths, prefix):
-        for p in paths:
+        """List the files and return their IDs, numbered so that each is unique."""
+        ids = []
+        for number, p in enumerate(paths, start=1):
+            file_id = f"{prefix}-{number:04d}"
+            ids.append(file_id)
             f = SubElement(
                 filegrp,
                 "file",
                 {
-                    "ID": f"{prefix}-{p.name}",
+                    "ID": file_id,
                     "MIMETYPE": mimetype_for(p),
                     "CHECKSUMTYPE": "SHA-256",
                     "CHECKSUM": compute_checksum(p, "sha-256"),
@@ -194,6 +198,7 @@ def write_simple_mets(aip_dir: Path, case_id: str) -> None:
             )
             loc = SubElement(f, "FLocat", {"{http://www.w3.org/1999/xlink}href": str(p.relative_to(aip_dir)), "LOCTYPE": "URL"})
             loc.set("{http://www.w3.org/1999/xlink}type", "simple")
+        return ids
 
     mets = Element(
         "mets",
@@ -213,21 +218,26 @@ def write_simple_mets(aip_dir: Path, case_id: str) -> None:
     data = list((aip_dir / "representations/rep1/data").glob("*"))
 
     fg_schemas = SubElement(fileSec, "fileGrp", {"USE": "Schemas"})
-    add_files(fg_schemas, schemas, "SCHEMA")
+    schema_ids = add_files(fg_schemas, schemas, "SCHEMA")
     fg_docs = SubElement(fileSec, "fileGrp", {"USE": "Documentation"})
-    add_files(fg_docs, docs, "DOC")
+    doc_ids = add_files(fg_docs, docs, "DOC")
     fg_meta = SubElement(fileSec, "fileGrp", {"USE": "Metadata"})
-    add_files(fg_meta, desc, "MD")
+    meta_ids = add_files(fg_meta, desc, "MD")
     fg_data = SubElement(fileSec, "fileGrp", {"USE": "Data"})
-    add_files(fg_data, data, "DATA")
+    data_ids = add_files(fg_data, data, "DATA")
 
     # Minimal structMap
     structMap = SubElement(mets, "structMap", {"TYPE": "PHYSICAL"})
     div_root = SubElement(structMap, "div", {"TYPE": "AIP", "LABEL": case_id})
-    for href_list, label in [(schemas, "Schemas"), (docs, "Documentation"), (desc, "Metadata"), (data, "Data")]:
+    for file_ids, label in [
+        (schema_ids, "Schemas"),
+        (doc_ids, "Documentation"),
+        (meta_ids, "Metadata"),
+        (data_ids, "Data"),
+    ]:
         div = SubElement(div_root, "div", {"LABEL": label})
-        for p in href_list:
-            SubElement(div, "fptr", {"FILEID": f"{label.upper()}-{p.name}"})
+        for file_id in file_ids:
+            SubElement(div, "fptr", {"FILEID": file_id})
 
     tree = ElementTree(mets)
     tree.write(aip_dir / "aip_mets.xml", encoding="utf-8", xml_declaration=True)
@@ -244,14 +254,14 @@ def write_simple_mets(aip_dir: Path, case_id: str) -> None:
     )
     rep_fileSec = SubElement(rep_root, "fileSec")
     rep_fg_data = SubElement(rep_fileSec, "fileGrp", {"USE": "Data"})
-    add_files(
+    rep_ids = add_files(
         rep_fg_data,
         [p for p in (aip_dir / "representations/rep1/data").glob("*")],
         "DATA",
     )
     rep_structMap = SubElement(rep_root, "structMap", {"TYPE": "PHYSICAL"})
     rep_div = SubElement(rep_structMap, "div", {"TYPE": "REPRESENTATION", "LABEL": "rep1"})
-    for p in (aip_dir / "representations/rep1/data").glob("*"):
-        SubElement(rep_div, "fptr", {"FILEID": f"DATA-{p.name}"})
+    for file_id in rep_ids:
+        SubElement(rep_div, "fptr", {"FILEID": file_id})
     rep_tree = ElementTree(rep_root)
     rep_tree.write(aip_dir / "representations" / "rep1" / "mets.xml", encoding="utf-8", xml_declaration=True)

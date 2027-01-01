@@ -3,7 +3,7 @@
 AIP pipeline entrypoint (Fixty deferred).
 
 Flow:
-- ingest SIP/7z into workspace
+- ingest a SIP folder or zip into the workspace
 - parse & verify METS checksums
 - identify + verify (Siegfried/DROID) via FPR
 - normalize (PDF -> TIFF via Ghostscript; TIFF passthrough) via FPR
@@ -47,7 +47,7 @@ class FileResult:
 
 
 def extract_if_needed(path: Path, work_root: Path) -> Path:
-    """If path is a 7z/zip, extract to temp; if dir, copy to temp."""
+    """Extract a zip to temp, or copy a folder to temp."""
     if path.is_dir():
         dest = work_root / path.name
         if dest.exists():

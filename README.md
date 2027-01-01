@@ -62,7 +62,7 @@ gave 9 TIFF files, one `.7z` archive and one row in Postgres.
 ```text
 temporal/         workflow, worker and start command
 aip_pipeline.py   the steps in order
-scripts/          the steps themselves
+scripts/          reading the package, format rules, packing, saving
 docker/           images for the tools, and the Compose file
 samples/          one public sample package
 ```

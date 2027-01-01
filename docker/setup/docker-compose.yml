@@ -1,12 +1,4 @@
 services:
-  freshclam:
-    image: clamav/clamav:latest
-    container_name: sip_poc_freshclam
-    command: ["freshclam", "-d"]
-    volumes:
-      - clamav_db:/var/lib/clamav
-    restart: unless-stopped
-
   elasticsearch:
     image: docker.elastic.co/elasticsearch/elasticsearch:8.12.0
     container_name: sip_poc_elasticsearch
@@ -95,21 +87,6 @@ services:
     profiles: ["tools"]
     restart: unless-stopped
 
-  imagemagick:
-    image: dpokidov/imagemagick:7.1.1-8
-    container_name: sip_poc_imagemagick
-    profiles: ["tools"]
-    entrypoint: ["sleep", "infinity"]
-    restart: unless-stopped
-
-  ffmpeg:
-    image: jrottenberg/ffmpeg:4.4-ubuntu2004
-    container_name: sip_poc_ffmpeg
-    profiles: ["tools"]
-    entrypoint: ["sleep", "infinity"]
-    restart: unless-stopped
-
 volumes:
-  clamav_db:
   es_data:
   pg_data:
